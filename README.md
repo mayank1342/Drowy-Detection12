@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DrowsyGuard 🚗💤
 
 DrowsyGuard is a production-ready Flutter application that uses the front camera to detect driver drowsiness in real-time, working entirely offline using Google ML Kit face detection.
@@ -23,3 +24,6 @@ Because of `audioplayers` dependency, it will fail to read the dummy text bytes 
 - **History Metrics & Data tracking** using SharedPreferences
 - **Battery & Perf optimizations**, utilizing processing gates and `FaceDetectorMode.accurate`
 #
+=======
+# Drowy-Detection12
+>>>>>>> 778d1c1ecae561ea7a449486708f1bbf25102393
